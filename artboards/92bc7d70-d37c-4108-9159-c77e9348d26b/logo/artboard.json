@@ -1,0 +1,14 @@
+{
+  "board_id": "logo",
+  "scope_id": "92bc7d70-d37c-4108-9159-c77e9348d26b",
+  "board_kind": "logo",
+  "name": "Foglamp Press logo",
+  "description": "brief.md",
+  "style_id": null,
+  "aspect": "square",
+  "image": null,
+  "figure_images": {},
+  "figure_blocking": {},
+  "layer_groups": {},
+  "character_references": []
+}

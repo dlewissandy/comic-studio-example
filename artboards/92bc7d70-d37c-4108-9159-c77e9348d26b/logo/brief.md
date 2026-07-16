@@ -1,0 +1,1 @@
+A round lamp lens glowing through stylized fog, ringed by the words FOGLAMP PRESS in sturdy maritime lettering — two colors, bold outline, readable at a stamp's size.

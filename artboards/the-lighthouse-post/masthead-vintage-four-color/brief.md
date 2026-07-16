@@ -1,0 +1,1 @@
+The series title “The Lighthouse Post” as a wordmark.
