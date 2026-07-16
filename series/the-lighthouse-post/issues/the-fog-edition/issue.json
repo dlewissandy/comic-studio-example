@@ -1,0 +1,22 @@
+{
+  "issue_id": "the-fog-edition",
+  "name": "The Fog Edition",
+  "style_id": "vintage-four-color",
+  "series_id": "the-lighthouse-post",
+  "story": "story.md",
+  "broken_script_sha": null,
+  "issue_number": 1,
+  "publication_date": null,
+  "price": null,
+  "writer": "Edda Lumen (as told to the keeper's cat)",
+  "artist": null,
+  "colorist": null,
+  "creative_minds": null,
+  "layout_feel": {
+    "density": 0.0,
+    "verticality": 0.0,
+    "irregularity": 0.0,
+    "variety": 0.0
+  },
+  "layout_by_scene": false
+}

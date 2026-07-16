@@ -1,0 +1,7 @@
+# working paper — the studio's local scratch, never history
+.trash/
+.queue/
+.spend.json
+**/exports/
+**/.trash--*
+.DS_Store

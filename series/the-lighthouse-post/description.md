@@ -1,0 +1,1 @@
+Edda Lumen keeps the last staffed lighthouse on the Gannet Shoals — and prints the town's only newspaper on the lamp-room's old press.  One sheet, once a week, and somehow always exactly the news the fog is about to make matter.
